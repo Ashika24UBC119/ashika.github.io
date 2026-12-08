@@ -1,18 +1,69 @@
-# Ashika J — Signature Portfolio
+# Ashika J | AI & ML Undergraduate | Aspiring Software Engineer
 
-A responsive, single-page portfolio with a dark navy + teal visual identity and prominent academic/internship highlights.
+Welcome to my GitHub repository!
 
-## Run locally
-Open `index.html` in a browser. Internet is needed for the Google Fonts import.
+I'm Ashika J, a BCA student specializing in Artificial Intelligence and Machine Learning at Marian College Kuttikkanam (Autonomous), affiliated with Mahatma Gandhi University.
 
-## Personalise before publishing
-1. Add your portrait to `assets/` and name it `profile.jpg`.
-2. Replace the initials/photo placeholder in `index.html` with:
-   `<img src="assets/profile.jpg" alt="Portrait of Ashika J">`
-   Add CSS for `.photo-placeholder img { width:100%; height:100%; object-fit:cover; }`.
-3. Add your latest resume PDF as `assets/Ashika-J-Resume.pdf` and add a download link if desired.
-4. Add GitHub repository/live-demo URLs to the relevant project cards when available.
-5. Add original certificate scans and verification URLs when available.
+I'm passionate about software development, artificial intelligence, and building practical solutions through technology. I enjoy exploring new technologies and applying my knowledge through projects and hands-on learning experiences.
 
-## Accuracy note
-The internship metric is shown as 240+ hours as requested. Confirm that the hour count matches your internship record before publishing. Project descriptions reflect the supplied portfolio details; add only features you have personally implemented.
+## About Me
+
+-  BCA – Artificial Intelligence & Machine Learning
+-  Interested in Software Development, AI and Machine Learning
+-  Completed 240+ hours of Data Science and AI internship experience
+-  Continuously learning and improving my technical skills
+-  Aspiring to build a career in the software and technology industry
+
+## Technical Skills
+
+- **Programming Languages:** Java, Python
+- **Core Concepts:** Object-Oriented Programming, Data Structures, AI & ML Fundamentals
+- **Database:** MySQL, SQL
+- **AI & ML Tools:** OpenAI APIs, Pinecone, n8n
+- **Tools & Platforms:** Git, GitHub, Google Colab, VS Code, Power BI
+
+## Projects
+
+### 1. AI-Powered RAG Chatbot
+A Retrieval-Augmented Generation chatbot designed to retrieve relevant information from a knowledge base and generate context-aware responses.
+
+**Technologies:** Python, OpenAI, Pinecone, n8n
+
+### 2. Smart Grocery Store Billing System
+A desktop-based application developed to manage products, track inventory and automate billing operations.
+
+**Technologies:** Java, Swing, JDBC, MySQL
+
+### 3. StudyMate AI – AI Study Notes Generator
+An AI-powered application that converts study materials into structured notes, summaries, practice questions and flashcards.
+
+**Technologies:** Python, Streamlit, Gemini API
+
+## Internship Experience
+
+**Data Science & Artificial Intelligence Intern – IPSR Solutions Limited**
+
+- Completed an 8-week internship involving 240+ hours of practical learning.
+- Worked on data preprocessing, exploratory data analysis and machine learning models.
+- Explored AI-powered chatbot development using RAG architecture.
+- Gained hands-on experience with Python, Power BI, n8n and Pinecone.
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**  
+Specialization: Artificial Intelligence & Machine Learning  
+Marian College Kuttikkanam (Autonomous)  
+Expected Graduation: 2027
+
+## Achievements & Certifications
+
+- Smart India Hackathon (SIH) 2026 – Institutional Level Participation
+- Industry-led Certificate Course in Data Science & AI – IPSR
+- Certificate of Appreciation – Mozilla Responsible Computing Challenge National Conference
+- Introduction to Artificial Intelligence – Simplilearn
+- GitHub Basics – Simplilearn
+
+
+---
+
+*Thank you for visiting my profile. I'm always eager to learn, collaborate and build meaningful technology solutions.*
